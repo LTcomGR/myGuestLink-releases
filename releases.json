@@ -2,6 +2,34 @@
   "product": "myGuestLink",
   "releases": [
     {
+      "version": "1.2.0",
+      "date": "2026-12-16",
+      "important": false,
+      "notes": {
+        "en": [
+          "New-version notice: reception and the administrator see when a new myGuestLink comes out, what is new and whom to call (Setup > License: your partner).",
+          "Rooms per cleaner: Users > Rooms gives a housekeeping or maintenance user room groups or single rooms; the app then shows only those.",
+          "Cleaning levels with their own intervals, e.g. full cleaning every 3 days and at check-out, sheets and towels every 2 days, towels daily.",
+          "New user type Manager: the hotel's own settings, reception and staff users, and exporting the history.",
+          "Setup > Data: how long the history is kept; the History window exports to CSV (Excel) or text."
+        ],
+        "el": [
+          "Ειδοποίηση νέας έκδοσης: η ρεσεψιόν και ο διαχειριστής βλέπουν πότε βγαίνει νέο myGuestLink, τι νέο έχει και με ποιον να επικοινωνήσουν (Ρυθμίσεις > Άδεια χρήσης: ο συνεργάτης σας).",
+          "Δωμάτια ανά καμαριέρα: Χρήστες > Δωμάτια δίνει σε χρήστη καθαριότητας ή συντήρησης ομάδες δωματίων ή μεμονωμένα δωμάτια· η εφαρμογή δείχνει μόνο αυτά.",
+          "Είδη καθαρισμού με δικό τους διάστημα, π.χ. πλήρης καθαρισμός κάθε 3 ημέρες και στο check-out, σεντόνια και πετσέτες κάθε 2 ημέρες, πετσέτες κάθε μέρα.",
+          "Νέος τύπος χρήστη Υπεύθυνος: ρυθμίσεις του ξενοδοχείου, χρήστες ρεσεψιόν και προσωπικού, εξαγωγή ιστορικού.",
+          "Ρυθμίσεις > Δεδομένα: πόσο καιρό κρατιέται το ιστορικό· το παράθυρο Ιστορικό εξάγει σε CSV (Excel) ή κείμενο."
+        ],
+        "de": [
+          "Hinweis auf neue Versionen: Rezeption und Administrator sehen, wenn ein neues myGuestLink erscheint, was neu ist und wen sie anrufen (Einstellungen > Lizenz: Ihr Partner).",
+          "Zimmer pro Reinigungskraft: Benutzer > Zimmer gibt Housekeeping- oder Haustechnik-Benutzern Zimmergruppen oder einzelne Zimmer; die App zeigt nur diese.",
+          "Reinigungsstufen mit eigenen Intervallen, z. B. Komplettreinigung alle 3 Tage und beim Check-out, Bettwäsche und Handtücher alle 2 Tage, Handtücher täglich.",
+          "Neuer Benutzertyp Manager: die Einstellungen des Hotels, Benutzer von Rezeption und Personal sowie Export des Verlaufs.",
+          "Einstellungen > Daten: wie lange der Verlauf aufbewahrt wird; das Fenster „Verlauf“ exportiert als CSV (Excel) oder Text."
+        ]
+      }
+    },
+    {
       "version": "1.1.0",
       "date": "2026-10-12",
       "important": false,
@@ -25,9 +53,15 @@
       "date": "2026-10-12",
       "important": false,
       "notes": {
-        "en": ["First release."],
-        "el": ["Πρώτη έκδοση."],
-        "de": ["Erste Version."]
+        "en": [
+          "First release."
+        ],
+        "el": [
+          "Πρώτη έκδοση."
+        ],
+        "de": [
+          "Erste Version."
+        ]
       }
     }
   ]
